@@ -1,0 +1,5 @@
+{
+  "properties": [
+    {"name":"splitmate.jwt-secret","type":"java.lang.String","description":"HS256 key, at least 32 random bytes."}
+  ]
+}
