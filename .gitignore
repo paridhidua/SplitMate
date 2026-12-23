@@ -1,0 +1,74 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+data/
+.maven-cache/
+
+### Local secrets (keep shared Spring defaults free of credentials) ###
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+secrets/
+.secrets/
+credentials/
+credentials.*
+*-credentials.*
+*_credentials.*
+secrets.*
+*.secret
+application-secrets*.properties
+application-secrets*.yml
+application-secrets*.yaml
+/application*.properties
+/application*.yml
+/application*.yaml
+/config/application*.properties
+/config/application*.yml
+/config/application*.yaml
+
+### PostgreSQL credentials, private keys, and keystores ###
+.pgpass
+pgpass.conf
+.pg_service.conf
+pg_service.conf
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+admin-key*
+admin_key*
+adminKey*
